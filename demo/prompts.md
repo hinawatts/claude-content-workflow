@@ -1,0 +1,1 @@
+"Using the context in context/brand-voice.md, context/audience.md, and context/offers.md, write a LinkedIn post promoting our AI Content System Workshop.

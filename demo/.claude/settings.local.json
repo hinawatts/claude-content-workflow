@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/Users/hinawatts/claude/workshop/demo/context\" && ls \"/Users/hinawatts/claude/workshop/demo\")",
+      "Bash(mkdir -p \"/Users/hinawatts/claude/workshop/demo/.claude/skills/linkedin-post\")",
+      "Bash(mkdir -p \"/Users/hinawatts/claude/workshop/demo/.claude/skills/project-update-email\")",
+      "mcp__7d6e29c3-3229-47c1-98b8-f3a2192eab19__notion-search",
+      "mcp__7d6e29c3-3229-47c1-98b8-f3a2192eab19__notion-fetch",
+      "mcp__7d6e29c3-3229-47c1-98b8-f3a2192eab19__notion-query-database-view"
+    ]
+  }
+}
